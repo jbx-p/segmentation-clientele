@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/*.csv
+!data/.gitkeep
+
+reports/*.csv
+
+.DS_Store
+Thumbs.db
